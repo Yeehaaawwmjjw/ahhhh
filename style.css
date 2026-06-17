@@ -1,0 +1,36 @@
+body{
+    margin:0;
+    background:black;
+    overflow:hidden;
+}
+
+#ecg{
+    position:fixed;
+    inset:0;
+    z-index:0;
+}
+
+#darkPulse{
+    position:fixed;
+    inset:0;
+    z-index:1;
+    background:black;
+    pointer-events:none;
+}
+
+#heart{
+    position:fixed;
+    inset:0;
+    z-index:2;
+}
+
+.name{
+    position:absolute;
+    color:#ff5c8a;
+    font-size:12px;
+    text-shadow:
+        0 0 4px #fff,
+        0 0 10px #ff0048,
+        0 0 20px #ff5c8a;
+    transform:translate(-50%,-50%);
+}
